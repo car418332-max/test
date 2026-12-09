@@ -1,3 +1,9 @@
 body{
     background-color: #f00e0e;
 }
+footer{
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+}
